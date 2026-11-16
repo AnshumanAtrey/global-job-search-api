@@ -1,0 +1,13 @@
+{
+  "searchTerms": [
+    "software engineer"
+  ],
+  "platforms": [
+    "hiringcafe",
+    "greenhouse",
+    "ashby",
+    "ycombinator",
+    "wellfound"
+  ],
+  "maxJobs": 100
+}

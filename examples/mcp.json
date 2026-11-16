@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "global-job-search-api": {
+      "url": "https://mcp.apify.com?tools=anshumanatrey/global-job-search-api",
+      "headers": {
+        "Authorization": "Bearer <YOUR_APIFY_TOKEN>"
+      }
+    }
+  }
+}
