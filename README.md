@@ -2,7 +2,7 @@
 
 [![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/global-job-search-api) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Global%20Job%20Search&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fglobal-job-search-api) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
 
-This repo is the public home of the [Global Job Search API - Remote Jobs, All-in-One, 18 Job Boards](https://apify.com/anshumanatrey/global-job-search-api) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
+This repo is the public home of the [Global Jobs Scraper, All-in-One Search API - 18 Job Boards](https://apify.com/anshumanatrey/global-job-search-api) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
 
 Global job search API for 18 job boards at once, worldwide and remote: type a job title and get the newest matching jobs from Hiring Cafe, Greenhouse, Lever, Workday, Ashby, SmartRecruiters, Workable, Cornerstone, Deel, Y Combinator, Wellfound, Welcome to the Jungle (with Otta), eFinancialCareers, Naukri, foundit, Instahyre, Hirist and Cutshort, searched live and in parallel, each job once. Every row has the title, company, places, remote or office, job type, published pay, posting date, the board it came from and the apply link. Turn on full details for the description.
 
@@ -88,6 +88,7 @@ Where others are cheaper: all but fantastic-jobs' API cost less than a search of
 | Remote or onsite (`workType`) | remote, hybrid or onsite |
 | Posted in the last (`postedWithin`) | 24 hours, 3, 7, 14 or 30 days (the default), any time, or your own period |
 | Number of jobs (`maxJobs`) | How many jobs in all, newest first across every board: 100 by default; 0 for every match |
+| Only new jobs (`onlyNewJobs`) | On: a run again returns only jobs no earlier run of it delivered, so a schedule never gets or pays for a job twice. Off by default |
 | Full details (`includeDetails`) | Adds the description as text and HTML, pay as numbers and the address |
 | Leave out words (`excludeTerms`) | Words that leave a job out when its title has them |
 | Job type (`employmentType`) | full-time, part-time, contract, intern or temporary |
@@ -234,7 +235,7 @@ Global Job Search reads public job postings, the pages any visitor sees without 
 - A run takes about as long as its slowest board, up to Time per board (`secondsPerBoard`, 240 seconds by default); a board stopped there delivers what it found, and the OUTPUT record says so.
 - Experience (`experienceYears`) keeps only jobs that state years: company career sites state none, so with it set only Hiring Cafe, Y Combinator, Wellfound, Welcome to the Jungle and the India boards can match.
 - Each board keeps the limits of its own actor: Workable's jobs feed can end before today's jobs, Instahyre reads its jobs one by one, and HiringCafe shows a search's newest 10,000 employers.
-- Read fast, Workday answers some career sites with HTTP 429: a run can miss a few of its 2,207 sites (8 in one run of 2026-11-13), named in the OUTPUT record.
+- Workday and Y Combinator answer Apify's own addresses HTTP 429, so on Apify those boards move to Apify Proxy by themselves, at our cost. A site still refused is named in the OUTPUT record.
 - The default 8 GB of memory is what reads all 18 boards in full in about four minutes; a run at 4 GB gets one CPU core and cuts the biggest boards at Time per board.
 - Pay is published on part of the jobs only, and `salary` is empty for the rest.
 - Places are matched as each board writes them, so a US city next to United States finds more.

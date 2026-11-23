@@ -33,6 +33,7 @@ Source: https://github.com/AnshumanAtrey/global-job-search-api
 - Remote or onsite (workType): remote, hybrid or onsite.
 - Posted in the last (postedWithin): 24 hours, 3, 7, 14 or 30 days (the default), any time, or your own period.
 - Number of jobs (maxJobs): jobs in all, newest first across every board; 100 by default; 0 for every match.
+- Only new jobs (onlyNewJobs): on, a run again returns only jobs no earlier run of it delivered, so a schedule never pays for a job twice.
 - Full details (includeDetails): the description as text and HTML, pay as numbers, the address.
 - Leave out words (excludeTerms), Job type (employmentType), Match descriptions (searchDescriptions).
 - Experience (experienceYears): 3, 2-5, 5+ or fresher; only boards that state years can match then (Hiring Cafe, Y Combinator, Wellfound, Welcome to the Jungle, the India boards).

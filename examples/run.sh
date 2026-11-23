@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Run Global Job Search API - Remote Jobs, All-in-One, 18 Job Boards on Apify and print the dataset rows as JSON.
+# Run Global Jobs Scraper, All-in-One Search API - 18 Job Boards on Apify and print the dataset rows as JSON.
 # Needs an Apify API token: https://console.apify.com/settings/integrations
 #   APIFY_TOKEN=... ./run.sh [input.json]
 set -euo pipefail

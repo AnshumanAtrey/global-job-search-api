@@ -1,4 +1,4 @@
-// Run Global Job Search API - Remote Jobs, All-in-One, 18 Job Boards on Apify and print each dataset row as JSON.
+// Run Global Jobs Scraper, All-in-One Search API - 18 Job Boards on Apify and print each dataset row as JSON.
 //   npm install apify-client
 //   APIFY_TOKEN=... node run.mjs
 import { readFileSync } from 'node:fs';
