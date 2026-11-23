@@ -235,7 +235,7 @@ Global Job Search reads public job postings, the pages any visitor sees without 
 - A run takes about as long as its slowest board, up to Time per board (`secondsPerBoard`, 240 seconds by default); a board stopped there delivers what it found, and the OUTPUT record says so.
 - Experience (`experienceYears`) keeps only jobs that state years: company career sites state none, so with it set only Hiring Cafe, Y Combinator, Wellfound, Welcome to the Jungle and the India boards can match.
 - Each board keeps the limits of its own actor: Workable's jobs feed can end before today's jobs, Instahyre reads its jobs one by one, and HiringCafe shows a search's newest 10,000 employers.
-- Workday and Y Combinator answer Apify's own addresses HTTP 429, so on Apify those boards move to Apify Proxy by themselves, at our cost. A site still refused is named in the OUTPUT record.
+- Workday and Y Combinator limit cloud scrapers (HTTP 429). Workday is read with a connection handshake of our own, and a board that still meets a 429 moves to Apify Proxy by itself, at our cost. A site still refused is named in the OUTPUT record.
 - The default 8 GB of memory is what reads all 18 boards in full in about four minutes; a run at 4 GB gets one CPU core and cuts the biggest boards at Time per board.
 - Pay is published on part of the jobs only, and `salary` is empty for the rest.
 - Places are matched as each board writes them, so a US city next to United States finds more.
