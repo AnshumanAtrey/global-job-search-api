@@ -1,8 +1,9 @@
-# Global Job Search API - Remote Jobs, All-in-One, 18 Job Boards
+# Global Jobs Scraper, All-in-One Search API - 18 Job Boards
 
 [![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/global-job-search-api) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Global%20Job%20Search&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fglobal-job-search-api) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
 
 This repo is the public home of the [Global Jobs Scraper, All-in-One Search API - 18 Job Boards](https://apify.com/anshumanatrey/global-job-search-api) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
+In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/global-job-search-api` (asks for your Apify API token).
 
 Global job search API for 18 job boards at once, worldwide and remote: type a job title and get the newest matching jobs from Hiring Cafe, Greenhouse, Lever, Workday, Ashby, SmartRecruiters, Workable, Cornerstone, Deel, Y Combinator, Wellfound, Welcome to the Jungle (with Otta), eFinancialCareers, Naukri, foundit, Instahyre, Hirist and Cutshort, searched live and in parallel, each job once. Every row has the title, company, places, remote or office, job type, published pay, posting date, the board it came from and the apply link. Turn on full details for the description.
 

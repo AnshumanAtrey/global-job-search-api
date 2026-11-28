@@ -1,4 +1,4 @@
-# Global Job Search API - Remote Jobs, All-in-One, 18 Job Boards
+# Global Jobs Scraper, All-in-One Search API - 18 Job Boards
 
 > Global job search API and job aggregator: one run searches 18 job boards worldwide, remote jobs too, newest first, each job once.
 

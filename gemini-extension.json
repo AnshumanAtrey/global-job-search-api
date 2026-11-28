@@ -1,0 +1,21 @@
+{
+  "name": "global-job-search-api",
+  "version": "1.0.0",
+  "description": "Universal job search across multiple job boards and career sites: Greenhouse, Lever, Workday, Ashby, Hiring Cafe, YC and 12 more. Remote jobs, worldwide.",
+  "mcpServers": {
+    "global-job-search-api": {
+      "httpUrl": "https://mcp.apify.com?tools=anshumanatrey/global-job-search-api",
+      "headers": {
+        "Authorization": "Bearer ${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Apify API token",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true,
+      "description": "From Apify Console, Settings, API & Integrations. Runs bill to this account."
+    }
+  ]
+}
