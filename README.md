@@ -1,20 +1,63 @@
 # Global Jobs Scraper, All-in-One Search API - 18 Job Boards
 
-[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/global-job-search-api) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Global%20Job%20Search&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fglobal-job-search-api) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
+[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-246DFF?style=for-the-badge)](https://apify.com/anshumanatrey/global-job-search-api?fpr=free-access) [![Add to Claude](https://img.shields.io/badge/Add%20to-Claude-D97757?style=for-the-badge)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Global%20Job%20Search&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fglobal-job-search-api) [![API examples](https://img.shields.io/badge/API-examples-24292F?style=for-the-badge)](examples)
 
-This repo is the public home of the [Global Jobs Scraper, All-in-One Search API - 18 Job Boards](https://apify.com/anshumanatrey/global-job-search-api) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
-In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/global-job-search-api` (asks for your Apify API token).
+This repo is the public home of the [Global Jobs Scraper, All-in-One Search API - 18 Job Boards](https://apify.com/anshumanatrey/global-job-search-api?fpr=free-access) actor on Apify: its docs, API examples in [`examples/`](examples), MCP setup and issues. The actor runs on Apify; its source code is private.
+In Gemini CLI: `gemini extensions install https://github.com/AnshumanAtrey/global-job-search-api` (asks for your Apify API token). Links to apify.com on this page carry a referral code that credits the author.
 
 Global job search API for 18 job boards at once, worldwide and remote: type a job title and get the newest matching jobs from Hiring Cafe, Greenhouse, Lever, Workday, Ashby, SmartRecruiters, Workable, Cornerstone, Deel, Y Combinator, Wellfound, Welcome to the Jungle (with Otta), eFinancialCareers, Naukri, foundit, Instahyre, Hirist and Cutshort, searched live and in parallel, each job once. Every row has the title, company, places, remote or office, job type, published pay, posting date, the board it came from and the apply link. Turn on full details for the description.
 
-Use it as an all-in-one, universal job search: one multi job board scraper and API with no login and no API key, an ATS jobs API for company career sites, a job aggregator feed for your own job board, or a daily job alert, from the Apify Console, the Apify API, Python, JavaScript, n8n, Make or an AI agent over MCP, and export JSON, CSV or Excel. It is the alternative to running 18 job scrapers one after another: every board is searched at the same time, so a run takes about as long as its slowest board. Available as an [Apify Actor](https://apify.com/anshumanatrey/global-job-search-api). $0.004 per job, $0.005 with full details, and $0.01 per board searched.
+Use it as an all-in-one, universal job search: one multi job board scraper and API with no login and no API key, an ATS jobs API for company career sites, a job aggregator feed for your own job board, or a daily job alert, from the Apify Console, the Apify API, Python, JavaScript, n8n, Make or an AI agent over MCP, and export JSON, CSV or Excel. It is the alternative to running 18 job scrapers one after another: every board is searched at the same time, so a run takes about as long as its slowest board. Available as an [Apify Actor](https://apify.com/anshumanatrey/global-job-search-api?fpr=free-access). $0.004 per job, $0.005 with full details, and $0.01 per board searched.
 
-**Use it from an AI assistant:**
+**⚡ Start in 60 seconds**
 
-- **Claude** (claude.ai and the desktop app): [Add Global Job Search to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Global%20Job%20Search&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fglobal-job-search-api), click Continue, sign in to Apify, Allow, and ask in plain words.
-- **Claude Code:** `claude mcp add --transport http global-job-search-api "https://mcp.apify.com?tools=anshumanatrey/global-job-search-api"`, then run `/mcp` to sign in to Apify.
-- **Codex:** `codex mcp add global-job-search-api --url "https://mcp.apify.com?tools=anshumanatrey/global-job-search-api"`, then `codex mcp login global-job-search-api`.
-- **Any other MCP client:** `https://mcp.apify.com?tools=anshumanatrey/global-job-search-api`, signed in with Apify or an `Authorization: Bearer <APIFY_TOKEN>` header.
+**[1] → Get a free Apify account:** [Create account](https://apify.com/anshumanatrey/global-job-search-api?fpr=free-access) (referral link: it credits this actor's author and costs you nothing). $5 of free usage every month, no card. That covers about 5 resume searches like the one below.
+
+**[2] → Connect it to your AI**, signed in with that same Apify account.
+
+One click:
+
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Global%20Job%20Search&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fglobal-job-search-api) [![Add to Cursor](https://img.shields.io/badge/Add_to-Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white)](https://cursor.com/en/install-mcp?name=global-job-search-api&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9nbG9iYWwtam9iLXNlYXJjaC1hcGkifQ%3D%3D) [![Add to LM Studio](https://img.shields.io/badge/Add_to-LM_Studio-4338CA?style=for-the-badge&logo=lmstudio&logoColor=white)](https://lmstudio.ai/install-mcp?name=global-job-search-api&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9nbG9iYWwtam9iLXNlYXJjaC1hcGkifQ%3D%3D) [![Add to Kiro](https://img.shields.io/badge/Add_to-Kiro-7C3AED?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTEyIDIuNWE3LjUgNy41IDAgMCAwLTcuNSA3LjV2MTAuNmwyLjUtMS42IDIuNSAxLjYgMi41LTEuNiAyLjUgMS42IDIuNS0xLjYgMi41IDEuNlYxMEE3LjUgNy41IDAgMCAwIDEyIDIuNXpNOS4zIDExLjVhMS4zIDEuMyAwIDEgMSAwLTIuNiAxLjMgMS4zIDAgMCAxIDAgMi42em01LjQgMGExLjMgMS4zIDAgMSAxIDAtMi42IDEuMyAxLjMgMCAwIDEgMCAyLjZ6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D&logoColor=white)](https://kiro.dev/launch/mcp/add?name=global-job-search-api&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fglobal-job-search-api%22%7D)
+
+One command:
+
+- ![Claude Code](https://img.shields.io/badge/Claude_Code-1_command-1F1A17?style=for-the-badge&logo=claude&logoColor=D97757) `claude mcp add --transport http global-job-search-api "https://mcp.apify.com?tools=anshumanatrey/global-job-search-api"`, then run `/mcp` to sign in
+- ![Codex](https://img.shields.io/badge/Codex-1_command-111111?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTQgNmw2IDYtNiA2IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIuNiIgZmlsbD0ibm9uZSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8%2BPHBhdGggZD0iTTEyLjUgMThoNy41IiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjIuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8%2BPC9zdmc%2B&logoColor=white) `codex mcp add global-job-search-api --url "https://mcp.apify.com?tools=anshumanatrey/global-job-search-api"`, then `codex mcp login global-job-search-api`
+- ![VS Code](https://img.shields.io/badge/VS_Code-1_command-0078D4?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTE3LjUgMi41IDkgMTAuMyA0LjcgNyAzIDcuOXY4LjJsMS43LjlMOSAxMy43bDguNSA3LjggMy41LTEuN1Y0LjJ6TTUgMTQuOVY5LjFsMyAyLjl6bTEyLjMgMS44TDEyIDEybDUuMy00Ljd6IiBmaWxsPSJ3aGl0ZSIvPjwvc3ZnPg%3D%3D&logoColor=white) `code --add-mcp '{"name":"global-job-search-api","type":"http","url":"https://mcp.apify.com?tools=anshumanatrey/global-job-search-api"}'`, then start the server from MCP: List Servers and sign in
+- ![Gemini CLI](https://img.shields.io/badge/Gemini_CLI-1_command-1A56DB?style=for-the-badge&logo=googlegemini&logoColor=white) `gemini extensions install https://github.com/AnshumanAtrey/global-job-search-api`
+
+By hand:
+
+- ![ChatGPT](https://img.shields.io/badge/Add_to-ChatGPT-0F0F0F?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTQgNS41QTIuNSAyLjUgMCAwIDEgNi41IDNoMTFBMi41IDIuNSAwIDAgMSAyMCA1LjV2OGEyLjUgMi41IDAgMCAxLTIuNSAyLjVIMTBsLTUgNHYtNC4yQTIuNSAyLjUgMCAwIDEgNCAxMy41eiIgZmlsbD0id2hpdGUiLz48L3N2Zz4%3D&logoColor=white) Settings → Apps → Advanced settings → Developer mode on → Create app → paste the URL below → sign in to Apify
+- ![Perplexity](https://img.shields.io/badge/Add_to-Perplexity-1A7F8E?style=for-the-badge&logo=perplexity&logoColor=white) (Pro) Settings → Connectors → Add custom connector → Remote → paste the URL below → sign in to Apify
+- **Any other AI app:** add a remote MCP server with `https://mcp.apify.com?tools=anshumanatrey/global-job-search-api`
+- **Apify AI or Apify's MCP server:** ask for `anshumanatrey/global-job-search-api` by its ID
+
+**[3] → Paste this prompt** and attach your resume:
+
+```text
+Find me jobs with Global Job Search (anshumanatrey/global-job-search-api).
+1. Read my resume closely. Write out the job titles I fit, 5 to 10 search terms (titles and their synonyms), the cities or countries I want, remote or onsite, and full-time, part-time or contract. Ask about anything unclear, then wait for my OK.
+2. After my OK, run ONE search with all the terms together, only on the boards that cover my country and field, posted in the last 30 days, up to 200 jobs. No test runs, no repeats.
+3. Fetch every job the run returns, not just the first page, and show them all: I pay for each one. Rank them by fit with my resume, best first: title, company, location, remote or onsite, salary if listed, date posted, apply link, and one line on why it fits.
+```
+
+One search like this costs about $1: 200 jobs at $0.004 plus $0.01 per board.
+
+✅ Read live at run time · ✅ 18 boards, India's 5 included · ✅ Each job once · ✅ Set a max cost per run
+
+| Actor | Users, 30 days | What its description names | Per job | Start fee | 100 jobs |
+|---|---|---|---|---|---|
+| fantastic-jobs/career-site-job-listing-api | 1,607 | 275,000+ career sites on 58 ATS, AI enrichment | $0.012 | $0.01 | $1.21 |
+| fantastic-jobs/career-site-job-listing-feed | 280 | The same career sites, as a feed | $0.0025 | $0.10 | $0.35 |
+| agentx/all-jobs-scraper | 204 | 42 job platforms | $0.0035 | $0.01 | $0.36 |
+| jobo.world/ats-jobs-api | 164 | 7 million jobs on 200+ ATS | $0.004 | $0.0002 | $0.40 |
+| hirebase/job-search | 145 | 4 million jobs from Greenhouse, Workday, Lever and 20+ ATS | $0.005 | $0.004 | $0.50 |
+| **This actor** | new | 18 boards: 10 job boards and 8 ATS, live | $0.004 | $0.01 a board | $0.58 (18 boards), $0.45 (5 boards) |
+
+[Full comparison of 10 actors, and where others are cheaper ↓](#how-does-the-price-compare-with-other-job-search-scrapers)
+
+🛠 Something off? [Open an issue](https://apify.com/anshumanatrey/global-job-search-api/issues/open?fpr=free-access) → we reply within hours.
 
 ## What does it do?
 
@@ -252,28 +295,28 @@ One board at a time, for less:
 
 | Actor | What it searches |
 |---|---|
-| [Hiring Cafe Jobs Scraper](https://apify.com/anshumanatrey/hiringcafe-jobs-search) | HiringCafe's 6 million jobs from employers' own career sites |
-| [Greenhouse Jobs Scraper](https://apify.com/anshumanatrey/greenhouse-jobs-search) | Jobs from every company on Greenhouse |
-| [Lever Jobs Scraper](https://apify.com/anshumanatrey/lever-jobs-search) | Jobs from 2,300+ companies on Lever |
-| [Workday Jobs Scraper](https://apify.com/anshumanatrey/workday-job-search) | Jobs from every company on Workday |
-| [Ashby Jobs Scraper](https://apify.com/anshumanatrey/ashby-jobs-search) | Jobs from every company on Ashby |
-| [SmartRecruiters Jobs Scraper](https://apify.com/anshumanatrey/smartrecruiters-jobs-search) | Jobs from 2,900+ companies on SmartRecruiters |
-| [Workable Jobs Scraper](https://apify.com/anshumanatrey/workable-job-search) | Jobs from every company on Workable |
-| [Cornerstone Jobs Scraper](https://apify.com/anshumanatrey/cornerstone-jobs-search) | Jobs from every company on Cornerstone |
-| [Deel Jobs Scraper](https://apify.com/anshumanatrey/deel-jobs-search) | Jobs from every company on Deel ATS, with pay |
-| [Y Combinator Jobs Scraper](https://apify.com/anshumanatrey/ycombinator-jobs-search) | YC startup jobs from Work at a Startup |
-| [Wellfound Jobs Scraper](https://apify.com/anshumanatrey/wellfound-jobs-search) | Startup jobs on Wellfound |
-| [Welcome to the Jungle Jobs Scraper](https://apify.com/anshumanatrey/welcome-to-the-jungle-jobs-search) | Welcome to the Jungle and Otta jobs |
-| [eFinancialCareers Jobs Scraper](https://apify.com/anshumanatrey/efinancialcareers-jobs-search) | Finance, banking and quant jobs |
-| [Naukri Jobs Scraper](https://apify.com/anshumanatrey/naukri-jobs-search) | India's biggest job board |
-| [Foundit Jobs Scraper](https://apify.com/anshumanatrey/foundit-jobs-search) | foundit (Monster India) in 9 countries |
-| [Instahyre Jobs Scraper](https://apify.com/anshumanatrey/instahyre-jobs-search) | Tech jobs on Instahyre |
-| [Hirist Jobs Scraper](https://apify.com/anshumanatrey/hirist-jobs-search) | Tech jobs on Hirist |
-| [Cutshort Jobs Scraper](https://apify.com/anshumanatrey/cutshort-jobs-search) | Startup jobs on Cutshort |
+| [Hiring Cafe Jobs Scraper](https://apify.com/anshumanatrey/hiringcafe-jobs-search?fpr=free-access) | HiringCafe's 6 million jobs from employers' own career sites |
+| [Greenhouse Jobs Scraper](https://apify.com/anshumanatrey/greenhouse-jobs-search?fpr=free-access) | Jobs from every company on Greenhouse |
+| [Lever Jobs Scraper](https://apify.com/anshumanatrey/lever-jobs-search?fpr=free-access) | Jobs from 2,300+ companies on Lever |
+| [Workday Jobs Scraper](https://apify.com/anshumanatrey/workday-job-search?fpr=free-access) | Jobs from every company on Workday |
+| [Ashby Jobs Scraper](https://apify.com/anshumanatrey/ashby-jobs-search?fpr=free-access) | Jobs from every company on Ashby |
+| [SmartRecruiters Jobs Scraper](https://apify.com/anshumanatrey/smartrecruiters-jobs-search?fpr=free-access) | Jobs from 2,900+ companies on SmartRecruiters |
+| [Workable Jobs Scraper](https://apify.com/anshumanatrey/workable-job-search?fpr=free-access) | Jobs from every company on Workable |
+| [Cornerstone Jobs Scraper](https://apify.com/anshumanatrey/cornerstone-jobs-search?fpr=free-access) | Jobs from every company on Cornerstone |
+| [Deel Jobs Scraper](https://apify.com/anshumanatrey/deel-jobs-search?fpr=free-access) | Jobs from every company on Deel ATS, with pay |
+| [Y Combinator Jobs Scraper](https://apify.com/anshumanatrey/ycombinator-jobs-search?fpr=free-access) | YC startup jobs from Work at a Startup |
+| [Wellfound Jobs Scraper](https://apify.com/anshumanatrey/wellfound-jobs-search?fpr=free-access) | Startup jobs on Wellfound |
+| [Welcome to the Jungle Jobs Scraper](https://apify.com/anshumanatrey/welcome-to-the-jungle-jobs-search?fpr=free-access) | Welcome to the Jungle and Otta jobs |
+| [eFinancialCareers Jobs Scraper](https://apify.com/anshumanatrey/efinancialcareers-jobs-search?fpr=free-access) | Finance, banking and quant jobs |
+| [Naukri Jobs Scraper](https://apify.com/anshumanatrey/naukri-jobs-search?fpr=free-access) | India's biggest job board |
+| [Foundit Jobs Scraper](https://apify.com/anshumanatrey/foundit-jobs-search?fpr=free-access) | foundit (Monster India) in 9 countries |
+| [Instahyre Jobs Scraper](https://apify.com/anshumanatrey/instahyre-jobs-search?fpr=free-access) | Tech jobs on Instahyre |
+| [Hirist Jobs Scraper](https://apify.com/anshumanatrey/hirist-jobs-search?fpr=free-access) | Tech jobs on Hirist |
+| [Cutshort Jobs Scraper](https://apify.com/anshumanatrey/cutshort-jobs-search?fpr=free-access) | Startup jobs on Cutshort |
 
 ## Documentation
 
-- Apify Store: https://apify.com/anshumanatrey/global-job-search-api
+- Apify Store: https://apify.com/anshumanatrey/global-job-search-api?fpr=free-access
 - GitHub: https://github.com/AnshumanAtrey/global-job-search-api (docs, API and MCP examples, issues)
 
 ## Last updated
