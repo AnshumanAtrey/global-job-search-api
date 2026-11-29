@@ -49,11 +49,11 @@ One search like this costs about $1: 200 jobs at $0.004 plus $0.01 per board.
 
 | Actor | Users, 30 days | What its description names | Per job | Start fee | 100 jobs |
 |---|---|---|---|---|---|
-| fantastic-jobs/career-site-job-listing-api | 1,607 | 275,000+ career sites on 58 ATS, AI enrichment | $0.012 | $0.01 | $1.21 |
-| fantastic-jobs/career-site-job-listing-feed | 280 | The same career sites, as a feed | $0.0025 | $0.10 | $0.35 |
-| agentx/all-jobs-scraper | 204 | 42 job platforms | $0.0035 | $0.01 | $0.36 |
-| jobo.world/ats-jobs-api | 164 | 7 million jobs on 200+ ATS | $0.004 | $0.0002 | $0.40 |
-| hirebase/job-search | 145 | 4 million jobs from Greenhouse, Workday, Lever and 20+ ATS | $0.005 | $0.004 | $0.50 |
+| fantastic-jobs/career-site-job-listing-api | 1,601 | 275,000+ career sites on 58 ATS, AI enrichment | $0.012 | $0.01 | $1.21 |
+| fantastic-jobs/career-site-job-listing-feed | 278 | The same career sites, as a feed | $0.0025 | $0.10 | $0.35 |
+| jobo.world/ats-jobs-api | 266 | 7 million jobs on 200+ ATS | $0.004 | $0.0002 | $0.40 |
+| agentx/all-jobs-scraper | 207 | 42 job platforms | $0.0035 | $0.01 | $0.36 |
+| factpipe/ats-jobs-feed | 191 | 790,000 jobs on 8 ATS | $0.005 | none | $0.50 |
 | **This actor** | new | 18 boards: 10 job boards and 8 ATS, live | $0.004 | $0.01 a board | $0.58 (18 boards), $0.45 (5 boards) |
 
 [Full comparison of 10 actors, and where others are cheaper ↓](#how-does-the-price-compare-with-other-job-search-scrapers)
@@ -105,20 +105,20 @@ Set a maximum cost per run in Apify and the run reads only the boards that fit, 
 
 ## How does the price compare with other job search scrapers?
 
-Every actor on the Apify Store that searches several job boards or applicant tracking systems in one run and had 80 or more users in the last 30 days on 2026-11-13, ordered by users. Prices are each actor's live price on Apify's free plan that day, with the run start at its default memory.
+Every actor on the Apify Store that searches several job boards or applicant tracking systems in one run and had 80 or more users in the last 30 days on 2026-11-13. Users and prices re-read on 2026-11-29, ordered by users; prices are each actor's live price on Apify's free plan that day, with the run start at its default memory.
 
 | Actor | Users, 30 days | What its description names | Per job | Start fee | 100 jobs |
 |---|---|---|---|---|---|
-| fantastic-jobs/career-site-job-listing-api | 1,607 | 275,000+ career sites on 58 ATS, AI enrichment | $0.012 | $0.01 | $1.21 |
-| fantastic-jobs/career-site-job-listing-feed | 280 | The same career sites, as a feed | $0.0025 | $0.10 | $0.35 |
-| agentx/all-jobs-scraper | 204 | 42 job platforms | $0.0035 | $0.01 | $0.36 |
-| jobo.world/ats-jobs-api | 164 | 7 million jobs on 200+ ATS | $0.004 | $0.0002 | $0.40 |
-| hirebase/job-search | 145 | 4 million jobs from Greenhouse, Workday, Lever and 20+ ATS | $0.005 | $0.004 | $0.50 |
-| factpipe/ats-jobs-feed | 144 | 800,000 jobs on 8 ATS | $0.005 | none | $0.50 |
-| yugenox/ats-jobs-search | 143 | Live search of 12,000 career sites on Greenhouse, Lever and Ashby | $0.002 | none | $0.20 |
-| memo23/career-site-ats-jobs-api | 84 | 116 ATS, fetched at run time | $0.004 | $0.03 | $0.43 |
-| bovi/greenhouse-lever-ashby-job-scraper | 80 | Greenhouse, Lever and Ashby, by company or preset list | $0.0015 | $0.00005 | $0.15 |
-| jtpalms/ats-jobs-index | 80 | 17,000 career sites, indexed twice a day | $0.003 | $0.00005 | $0.30 |
+| fantastic-jobs/career-site-job-listing-api | 1,601 | 275,000+ career sites on 58 ATS, AI enrichment | $0.012 | $0.01 | $1.21 |
+| fantastic-jobs/career-site-job-listing-feed | 278 | The same career sites, as a feed | $0.0025 | $0.10 | $0.35 |
+| jobo.world/ats-jobs-api | 266 | 7 million jobs on 200+ ATS | $0.004 | $0.0002 | $0.40 |
+| agentx/all-jobs-scraper | 207 | 42 job platforms | $0.0035 | $0.01 | $0.36 |
+| factpipe/ats-jobs-feed | 191 | 790,000 jobs on 8 ATS | $0.005 | none | $0.50 |
+| yugenox/ats-jobs-search | 176 | Live search of 12,000 career sites on Greenhouse, Lever and Ashby | $0.002 | none | $0.20 |
+| hirebase/job-search | 152 | 6.5 million jobs from 80+ ATS, plus LinkedIn postings | $0.005 | $0.004 | $0.50 |
+| jtpalms/ats-jobs-index | 91 | 17,000 career sites, indexed twice a day | $0.003 | $0.00005 | $0.30 |
+| bovi/greenhouse-lever-ashby-job-scraper | 69 | Greenhouse, Lever and Ashby, by company or preset list | $0.0015 | $0.00005 | $0.15 |
+| memo23/career-site-ats-jobs-api | 50 | 116 ATS, fetched at run time | $0.004 | $0.00005 | $0.40 |
 | **This actor** | new | 18 boards: 10 job boards and 8 ATS, live | $0.004 | $0.01 a board | $0.58 (18 boards), $0.45 (5 boards) |
 
 Where others are cheaper: all but fantastic-jobs' API cost less than a search of all 18 boards here, because this actor reads every company on every board at the moment of your run, and the board fee pays for that reading; a search of 5 boards ($0.45) costs less than hirebase and factpipe. bovi, yugenox and jtpalms cost far less when Greenhouse, Lever and Ashby are all you need. For one board, the matching actor below costs far less: Hiring Cafe Jobs Scraper charges $0.000062 a job. Where others do more: the database actors cover more applicant tracking systems (58 to 200+) and add AI-extracted fields.
@@ -322,4 +322,4 @@ One board at a time, for less:
 
 ## Last updated
 
-2026-11-13 (version 1.0)
+2026-11-29 (version 1.0): price comparison re-read
