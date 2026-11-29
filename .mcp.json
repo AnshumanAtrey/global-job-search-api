@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "global-job-search-api": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=anshumanatrey/global-job-search-api"
+    }
+  }
+}

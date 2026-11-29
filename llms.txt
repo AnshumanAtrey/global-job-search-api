@@ -13,16 +13,16 @@ Source: https://github.com/AnshumanAtrey/global-job-search-api
 
 1. A free Apify account ($5 of free usage every month, no card): https://apify.com/anshumanatrey/global-job-search-api?fpr=free-access (referral link)
 2. Connect it, signed in with that same account:
-- Claude (claude.ai and the desktop app): https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Global%20Job%20Search&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fglobal-job-search-api
+- Claude (claude.ai and the desktop app): https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Global%20Job%20Search&connectorUrl=https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fglobal-job-search-api (or Customize > Connectors > Add > Add custom connector > paste the MCP URL).
 - Cursor: https://cursor.com/en/install-mcp?name=global-job-search-api&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9nbG9iYWwtam9iLXNlYXJjaC1hcGkifQ%3D%3D
-- VS Code: code --add-mcp '{"name":"global-job-search-api","type":"http","url":"https://mcp.apify.com?tools=anshumanatrey/global-job-search-api"}'
 - LM Studio: https://lmstudio.ai/install-mcp?name=global-job-search-api&config=eyJ1cmwiOiJodHRwczovL21jcC5hcGlmeS5jb20%2FdG9vbHM9YW5zaHVtYW5hdHJleS9nbG9iYWwtam9iLXNlYXJjaC1hcGkifQ%3D%3D
 - Kiro: https://kiro.dev/launch/mcp/add?name=global-job-search-api&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.apify.com%3Ftools%3Danshumanatrey%2Fglobal-job-search-api%22%7D
-- Claude Code: claude mcp add --transport http global-job-search-api "https://mcp.apify.com?tools=anshumanatrey/global-job-search-api", then /mcp to sign in.
+- Claude Code: /plugin install global-job-search-api --marketplace AnshumanAtrey/global-job-search-api (the tool plus a skill with the plan), or claude mcp add --transport http global-job-search-api "https://mcp.apify.com?tools=anshumanatrey/global-job-search-api"; then /mcp to sign in.
 - Codex: codex mcp add global-job-search-api --url "https://mcp.apify.com?tools=anshumanatrey/global-job-search-api", then codex mcp login global-job-search-api.
+- VS Code: code --add-mcp '{"name":"global-job-search-api","type":"http","url":"https://mcp.apify.com?tools=anshumanatrey/global-job-search-api"}'
 - Gemini CLI: gemini extensions install https://github.com/AnshumanAtrey/global-job-search-api
-- ChatGPT: Settings > Apps > Advanced settings > Developer mode on > Create app > paste the MCP URL > sign in to Apify.
-- Perplexity (Pro): Settings > Connectors > Add custom connector > Remote > paste the MCP URL > sign in to Apify.
+- ChatGPT: Plugins > Add > Add custom MCP server > paste the MCP URL, OAuth > tick "I understand" > Create as a plugin > sign in to Apify (a work account may need its admin to allow custom servers).
+- Perplexity: Computer > Plugins > Add custom > Import plugin from GitHub > paste https://github.com/AnshumanAtrey/global-job-search-api > sign in to Apify.
 - Any other MCP client: https://mcp.apify.com?tools=anshumanatrey/global-job-search-api, signed in with Apify or Authorization: Bearer <APIFY_TOKEN>.
 - Apify AI or Apify's MCP server: ask for anshumanatrey/global-job-search-api by its ID.
 3. A prompt that works (attach your resume):
@@ -31,8 +31,6 @@ Source: https://github.com/AnshumanAtrey/global-job-search-api
    1. Read my resume closely. Write out the job titles I fit, 5 to 10 search terms (titles and their synonyms), the cities or countries I want, remote or onsite, and full-time, part-time or contract. Ask about anything unclear, then wait for my OK.
    2. After my OK, run ONE search with all the terms together, only on the boards that cover my country and field, posted in the last 30 days, up to 200 jobs. No test runs, no repeats.
    3. Fetch every job the run returns, not just the first page, and show them all: I pay for each one. Rank them by fit with my resume, best first: title, company, location, remote or onsite, salary if listed, date posted, apply link, and one line on why it fits.
-
-One search like this costs about $1: 200 jobs at $0.004 plus $0.01 per board.
 
 ## Key features
 

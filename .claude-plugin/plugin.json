@@ -1,0 +1,13 @@
+{
+  "name": "global-job-search-api",
+  "displayName": "Global Jobs Scraper, All-in-One Search API - 18 Job Boards",
+  "description": "Universal job search across multiple job boards and career sites: Greenhouse, Lever, Workday, Ashby, Hiring Cafe, YC and 12 more. Remote jobs, worldwide.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "homepage": "https://apify.com/anshumanatrey/global-job-search-api",
+  "repository": "https://github.com/AnshumanAtrey/global-job-search-api",
+  "license": "MIT"
+}

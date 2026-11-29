@@ -1,0 +1,14 @@
+{
+  "name": "global-job-search-api",
+  "owner": {
+    "name": "Anshuman Atrey",
+    "url": "https://apify.com/anshumanatrey"
+  },
+  "plugins": [
+    {
+      "name": "global-job-search-api",
+      "source": "./",
+      "description": "Universal job search across multiple job boards and career sites: Greenhouse, Lever, Workday, Ashby, Hiring Cafe, YC and 12 more. Remote jobs, worldwide."
+    }
+  ]
+}
