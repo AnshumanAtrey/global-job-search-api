@@ -200,7 +200,7 @@ Each board adds the fields its own actor gives, such as Hiring Cafe's `seniority
 
 ## How fast is it?
 
-Minutes, because the boards are read at the same time, the company career sites each in a process of their own. On Apify at the default 8 GB on 2026-11-13: data analyst in London on all 18 boards took 236 s and read every company on every board (Greenhouse's 8,357 job boards in 178 s, Ashby's 3,814 in 83 s, SmartRecruiters' 2,917 in 130 s, Lever's 2,396 in 145 s, Workday's 2,207 in 231 s); the job boards with their own search answered in 2 to 77 s. The example input, software engineer on 5 boards, took 113 s. Apify gives a run one CPU core for each 4 GB: at 4 GB, a search of all 18 boards is cut at Time per board (`secondsPerBoard`) with part of the big boards unread, and 16 GB runs faster. On a laptop the same day, software engineer on 16 boards took 255 s in one run, while the same search one board at a time added up to 938 s.
+Minutes, because the boards are read at the same time, the company career sites each in a process of their own. On Apify at the default 8 GB on 2026-11-13: data analyst in London on all 18 boards took 236 s and read every company on every board (Greenhouse's 8,357 job boards in 178 s, Ashby's 3,814 in 83 s, SmartRecruiters' 2,917 in 130 s, Lever's 2,396 in 145 s, Workday's 2,207 in 231 s); the job boards with their own search answered in 2 to 77 s. The example input, software engineer on 5 boards, took 144 s on 2026-12-26 (run y8MuBO8a7IVGkfrYc). Apify gives a run one CPU core for each 4 GB: at 4 GB, a search of all 18 boards is cut at Time per board (`secondsPerBoard`) with part of the big boards unread, and 16 GB runs faster. On a laptop the same day, software engineer on 16 boards took 255 s in one run, while the same search one board at a time added up to 938 s.
 
 ## Common questions
 
@@ -280,7 +280,7 @@ Global Job Search reads public job postings, the pages any visitor sees without 
 - A run takes about as long as its slowest board, up to Time per board (`secondsPerBoard`, 240 seconds by default); a board stopped there delivers what it found, and the OUTPUT record says so.
 - Experience (`experienceYears`) keeps only jobs that state years: company career sites state none, so with it set only Hiring Cafe, Y Combinator, Wellfound, Welcome to the Jungle and the India boards can match.
 - Each board keeps the limits of its own actor: Workable's jobs feed can end before today's jobs, Instahyre gives the newest of a very broad word's 1,260 best matches, and HiringCafe shows a search's newest 10,000 employers.
-- Workday and Y Combinator limit cloud scrapers (HTTP 429). Workday is read with a connection handshake of our own, and a board that still meets a 429 moves to Apify Proxy by itself, at our cost. A site still refused is named in the OUTPUT record.
+- Workday, Y Combinator and Greenhouse limit cloud scrapers (HTTP 429). Workday is read with a connection handshake of our own, and a board that still meets a 429 moves to Apify Proxy by itself, at our cost. A site still refused is named in the OUTPUT record.
 - The default 8 GB of memory is what reads all 18 boards in full in about four minutes; a run at 4 GB gets one CPU core and cuts the biggest boards at Time per board.
 - Pay is published on part of the jobs only, and `salary` is empty for the rest.
 - Places are matched as each board writes them, so a US city next to United States finds more.
